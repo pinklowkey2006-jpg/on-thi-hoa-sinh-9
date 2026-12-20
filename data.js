@@ -1,6 +1,6 @@
 "use strict";
 window.KHTN_DATA = {
-  "version": 3,
+  "version": 4,
   "chemical": {
     "mc": [
       {
@@ -676,9 +676,9 @@ window.KHTN_DATA = {
           1,
           2
         ],
-        "explanation": "Hai kiểu hình mới so với bố mẹ là tím thấp và trắng cao. B và C trong đề gốc trùng ý, đều đúng.",
+        "explanation": "Theo file đáp án của giáo viên, chọn C: hoa tím thân thấp và hoa trắng thân cao là biến dị tổ hợp. Tuy nhiên, phương án B ghi cùng hai kiểu hình, chỉ đảo thứ tự. Vì vậy website chấp nhận cả B hoặc C để tránh chấm sai oan.",
         "source": "Đề cương gốc",
-        "issue": "Đề gốc có hai phương án B và C trùng nội dung.",
+        "issue": "File đáp án chọn C. Đề gốc có hai phương án B và C trùng nội dung, nên website chấp nhận cả hai.",
         "context": "Câu 1: Lai cây đậu hoa tím, thân cao với cây đậu hoa trắng, thân thấp được F₁ đồng loạt hoa tím, thân cao. Cho F₁ tự thụ phấn, F₂ có 1803 cây tím cao : 597 tím thấp : 603 trắng cao : 200 trắng thấp.",
         "image": false
       },
@@ -692,12 +692,11 @@ window.KHTN_DATA = {
           "4"
         ],
         "correct": [
-          2,
-          3
+          2
         ],
-        "explanation": "Đặc điểm (1),(3),(4) chắc chắn đúng. RNA như tRNA, rRNA có thể tạo liên kết H khi gấp cuộn, nên (5) cũng đúng theo kiến thức sinh học đầy đủ. Vì đề không rõ phạm vi, có thể chọn C hoặc D.",
+        "explanation": "Theo đáp án ôn tập của giáo viên, RNA có ba đặc điểm (1) mạch đơn, (3) cấu tạo theo nguyên tắc đa phân, (4) nucleotide A,U,G,C. Chọn C (3 đặc điểm). Lưu ý nâng cao: một số RNA như tRNA và rRNA có thể hình thành liên kết hydrogen ở cấu trúc gấp cuộn, nhưng không tính đặc điểm (5) theo đáp án SGK cơ bản ở đây.",
         "source": "Đề cương gốc",
-        "issue": "C hoặc D tùy cách hiểu RNA mạch đơn cơ bản hay có cấu trúc gấp cuộn.",
+        "issue": "Chấm theo đáp án giáo viên: C. Kiến thức mở rộng về liên kết hydrogen nội phân tử ở RNA được chú thích trong lời giải.",
         "context": null,
         "image": false
       },
@@ -839,9 +838,9 @@ window.KHTN_DATA = {
         "correct": [
           3
         ],
-        "explanation": "Mất cặp G–C làm số liên kết H giảm 3, chiều dài giảm 0,34 nm.",
+        "explanation": "Allele A″ mất một cặp G–C, do đó giảm 2 nucleotide, giảm 3 liên kết hydrogen và chiều dài gene giảm 0,34 nm (3,4 Å). Đáp án đúng theo nội dung là “Giảm chiều dài đoạn gene” (phương án D của website). Không chọn B vì giảm 1 liên kết H là sai.",
         "source": "Đề cương gốc",
-        "issue": "Đề gốc in nhãn C ở phương án thứ tư; website chuẩn hóa nhãn A–D theo vị trí.",
+        "issue": "Bản đáp án Word ghi B và C nhưng ký hiệu phương án của đề gốc bị lặp và phần B “giảm 1 liên kết H” không đúng. Website chuẩn hóa A–D: chọn D theo nội dung khoa học.",
         "context": "Allele A: 3′-G-T-C-A-A-T-A-T-C-G-5′ / 5′-C-A-G-T-T-A-T-A-G-C-3′. Allele A′: 3′-G-T-C-A-C-T-A-T-C-G-5′ / 5′-C-A-G-T-G-A-T-A-G-C-3′. Allele A″: 3′-G-T-C-A-A-T-A-T-C-5′ / 5′-C-A-G-T-T-A-T-A-G-3′.",
         "image": false
       }
@@ -918,10 +917,12 @@ window.KHTN_DATA = {
           "Đúng",
           "Sai"
         ],
-        "correct": [],
-        "explanation": "Một codon có 3 nucleotide, nhưng có ba codon kết thúc không mã hóa amino acid. Phát biểu đúng khi giới hạn ở codon mã hóa; sai nếu khẳng định mọi codon đều mã hóa. Đề gốc không nêu rõ.",
+        "correct": [
+          0
+        ],
+        "explanation": "Theo file đáp án giáo viên, chọn ĐÚNG theo định nghĩa codon mã hóa: bộ ba nucleotide trên mRNA quy định một amino acid. Cần nhớ ngoại lệ: ba codon UAA, UAG, UGA là tín hiệu kết thúc và không mã hóa amino acid. Nếu phát biểu được hiểu là “mọi codon”, câu chưa chặt chẽ.",
         "source": "Đề cương gốc",
-        "issue": "Phát biểu chưa chặt chẽ: không chấm đúng/sai tự động.",
+        "issue": "Chấm ĐÚNG theo file đáp án giáo viên; chú ý ba codon kết thúc là ngoại lệ.",
         "context": null,
         "image": false
       },
@@ -932,10 +933,12 @@ window.KHTN_DATA = {
           "Đúng",
           "Sai"
         ],
-        "correct": [],
-        "explanation": "Anticodon nằm trên tRNA, bắt cặp với codon trên mRNA. tRNA mang amino acid đến ribosome để gắn vào chuỗi; cách nói “để giải phóng ra một amino acid” không chính xác. Đề gốc có thể được hiểu khác nhau.",
+        "correct": [
+          0
+        ],
+        "explanation": "Theo file đáp án giáo viên, chọn ĐÚNG: anticodon là bộ ba đối mã trên tRNA, bắt cặp với codon trên mRNA, giúp đưa amino acid tương ứng tới ribosome. Nói chính xác hơn, amino acid được đưa vào chuỗi polypeptide, không phải do anticodon tự “giải phóng” amino acid.",
         "source": "Đề cương gốc",
-        "issue": "Phát biểu chưa chính xác: không chấm đúng/sai tự động.",
+        "issue": "Chấm ĐÚNG theo file đáp án giáo viên; câu gốc diễn đạt chức năng của anticodon chưa thật chuẩn.",
         "context": null,
         "image": false
       },
@@ -1166,17 +1169,17 @@ window.KHTN_DATA = {
       {
         "id": "S-B6",
         "title": "Câu 6",
-        "prompt": "Trả lời câu hỏi về amino acid và mã di truyền.",
+        "prompt": "Dựa vào chuỗi polypeptide từ Câu 5 và kiến thức về mã di truyền, trả lời các câu hỏi sau.",
         "hint": null,
         "source": "Đề cương gốc",
         "parts": [
           {
             "id": "a",
-            "stem": "Có bao nhiêu loại amino acid tiêu chuẩn được dùng để tổng hợp protein?",
+            "stem": "Chuỗi polypeptide tạo ra từ mRNA ở Câu 5 có bao nhiêu loại amino acid khác nhau?",
             "type": "number",
-            "expected": 20,
+            "expected": 5,
             "tolerance": 0.015,
-            "explanation": "Có 20 loại amino acid tiêu chuẩn trong hệ mã di truyền thông thường.",
+            "explanation": "Theo mRNA ở Câu 5, chuỗi polypeptide gồm Met – Gly – Ser – Ile – Gly – Ala – Ala (7 amino acid). Các loại khác nhau là Met, Gly, Ser, Ile, Ala: tổng cộng 5 loại. Không nhầm với 20 loại amino acid tiêu chuẩn trong sinh học.",
             "variants": []
           },
           {
