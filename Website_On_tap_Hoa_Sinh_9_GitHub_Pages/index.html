@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2531">
+  <meta name="description" content="Ôn tập Hóa – Sinh 9 theo đề cương cuối học kì I: trắc nghiệm chấm ngay, trả lời ngắn có gợi ý và luyện lại câu sai.">
+  <title>Ôn tập Hóa – Sinh 9 | KHTN · Kết nối tri thức</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Bỏ qua đến nội dung</a>
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="#" class="brand" id="home-link" aria-label="Trở về đầu trang">
+        <span class="brand-icon" aria-hidden="true">K<span>9</span></span>
+        <span class="brand-text"><strong>ÔN TẬP KHTN 9</strong><small>HÓA HỌC · SINH HỌC</small></span>
+      </a>
+      <div class="header-meta"><span class="signal-dot"></span> Không cần tài khoản <span class="header-divider">·</span> Lưu trên máy</div>
+    </div>
+  </header>
+  <main id="main-content" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="small-line"></span> ÔN THI CUỐI HỌC KÌ I · 2026–2027</div>
+        <h1 id="hero-title">Học chắc từng câu.<br><span>Sai đâu, hiểu đó.</span></h1>
+        <p>Đề luyện theo tài liệu Trường THCS Hoài Đức. Chọn đáp án để được chấm ngay; bài tự luận có gợi ý, ô trả lời và lời giải từng bước.</p>
+        <div class="hero-tags"><span>✓ Trắc nghiệm</span><span>✓ Đúng / Sai</span><span>✓ Trả lời ngắn</span><span>✓ Ôn lại câu sai</span></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="study-card card-one"><span class="sc-mini">HÓA HỌC</span><b>CH₄ + 2O₂</b><span>→ CO₂ + 2H₂O</span></div>
+        <div class="study-card card-two"><span class="sc-mini">SINH HỌC</span><b>DNA → RNA</b><span>→ Protein</span></div>
+        <div class="visual-star">✦</div>
+      </div>
+    </section>
+
+    <section class="workbench" aria-label="Khu vực luyện thi">
+      <div class="section-header"><div><div class="section-eyebrow">BẮT ĐẦU LUYỆN TẬP</div><h2>Chọn môn học</h2></div><span class="tiny-note">Tiến độ tự lưu trong trình duyệt</span></div>
+      <div class="subject-cards" id="subject-cards" role="group" aria-label="Chọn môn học"></div>
+      <div class="stats-row" id="stats-row" aria-live="polite"></div>
+      <div class="practice-layout">
+        <aside class="left-column">
+          <div class="side-panel">
+            <h3>Phần luyện tập</h3>
+            <div class="modes" id="mode-list" role="group" aria-label="Chọn dạng câu hỏi"></div>
+          </div>
+          <div class="side-panel reference-panel">
+            <div class="ref-title"><span class="spark-icon">✧</span> Sổ tay công thức</div>
+            <div id="formula-list"></div>
+            <div class="ref-foot">Chỉ những công thức xuất hiện trong đề cương.</div>
+          </div>
+          <div class="side-panel storage-panel">
+            <div class="ref-title">Quyền riêng tư</div>
+            <p>Đáp án và điểm chỉ lưu trên trình duyệt của thiết bị này. Website không thu họ tên hay gửi dữ liệu về máy chủ.</p>
+            <button class="text-button" id="clear-all" type="button">Xóa toàn bộ tiến độ</button>
+          </div>
+        </aside>
+        <section class="main-column" aria-labelledby="practice-title">
+          <div class="exam-header">
+            <div><div class="exam-eyebrow" id="exam-eyebrow">HÓA HỌC · CHỌN ĐÁP ÁN</div><h2 id="practice-title">Trắc nghiệm Hóa học</h2><p id="exam-subtitle"></p></div>
+            <span class="source-tag" id="exam-origin">CÂU BỔ SUNG</span>
+          </div>
+          <div class="progress-row"><div><strong id="progress-label">0/20 câu đã làm</strong><small id="progress-description">Đúng: 0 · Cần xem lại: 0</small></div><span class="score-counter" id="score-counter">0%</span></div>
+          <div class="progress-track"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+          <div class="toolbar" role="group" aria-label="Lọc câu hỏi">
+            <button id="filter-all" class="filter-tab active" type="button">Tất cả câu</button>
+            <button id="filter-wrong" class="filter-tab" type="button">Luyện câu sai <span class="wrong-count" id="wrong-count">0</span></button>
+            <button id="filter-unanswered" class="filter-tab" type="button">Chưa làm</button>
+            <div class="toolbar-spacer"></div>
+            <button class="reset-btn" id="reset-section" type="button" title="Làm lại toàn bộ phần đang xem">↻ <span>Làm lại phần này</span></button>
+          </div>
+          <div id="review-banner" hidden></div>
+          <div id="question-list" class="question-list" aria-live="polite"></div>
+          <nav class="pager" aria-label="Phân trang câu hỏi"><button id="prev-page" class="pager-btn" type="button">← Trang trước</button><span id="page-count">Trang 1/1</span><button id="next-page" class="pager-btn primary" type="button">Trang sau →</button></nav>
+          <div id="completion" hidden></div>
+        </section>
+      </div>
+    </section>
+    <footer class="footer"><div><strong>Ôn tập KHTN 9</strong><span> · Theo đề cương Hóa học và Sinh học HKI 2026–2027</span></div><span>Học từ kiến thức · Giải bằng lập luận</span></footer>
+  </main>
+  <div class="toast" id="toast" aria-live="polite" role="status"></div>
+</body>
+</html>
